@@ -1,0 +1,10 @@
+{
+  "bindings": [
+    {"role": "roles/owner", "members": ["user:breakglass@example.com", "user:sam.dev@example.com"]},
+    {"role": "roles/editor", "members": ["serviceAccount:ci-deployer@example-project.iam.gserviceaccount.com"]},
+    {"role": "roles/viewer", "members": ["group:security@example.com"]},
+    {"role": "roles/container.developer", "members": ["group:engineering@example.com"]}
+  ],
+  "etag": "BwX1example",
+  "version": 1
+}
