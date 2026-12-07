@@ -1,0 +1,9 @@
+{
+  "users": [
+    {"primaryEmail": "breakglass@example.com", "suspended": false, "isEnrolledIn2Sv": true},
+    {"primaryEmail": "sam.dev@example.com", "suspended": false, "isEnrolledIn2Sv": true},
+    {"primaryEmail": "priya.ops@example.com", "suspended": false, "isEnrolledIn2Sv": false},
+    {"primaryEmail": "lee.left@example.com", "suspended": false, "isEnrolledIn2Sv": true},
+    {"primaryEmail": "jo.left@example.com", "suspended": true, "isEnrolledIn2Sv": true}
+  ]
+}
