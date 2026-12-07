@@ -1,0 +1,24 @@
+name: control-tests
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"   # weekly, so controls are tested on a rolling basis
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - run: python -m pytest -q
+      - name: Run control tests on sample evidence
+        run: python -m grc_tests --evidence-dir samples --out out --break-glass breakglass@example.com || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: control-evidence
+          path: out/
